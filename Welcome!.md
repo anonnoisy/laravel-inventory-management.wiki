@@ -5,3 +5,9 @@
 ### if you edit this project push to your git project, don't push to this git, is not open source project.
 
 _- Pandacode_
+
+### Installation
+
+- composer install
+- npm install if error try to using yarn
+- npm run prod
