@@ -11,7 +11,7 @@ _- Pandacode_
 - composer install
 - php artisan key:generate
 - php artisan migrate **NB** don't forget to change env.example to env then change to your database account
-- **add new user roles on user_roles table role name admin**
+- **add new user role on user_roles table, role name admin**
 - npm install if **error** try to using yarn
 - npm run prod
 - and enjoyed!
