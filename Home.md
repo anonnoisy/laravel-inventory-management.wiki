@@ -2,6 +2,6 @@
 
 ### This project is free to use! you can clone and edit this project, ejoyed guys!
 
-### if you edit this project push to yours git project, don't push to this git, is not open source project.
+### if you edit this project push to your git project, don't push to this git, is not open source project.
 
 _- Pandacode_
